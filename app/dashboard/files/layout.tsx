@@ -1,0 +1,7 @@
+export const metadata = { title: "文件" };
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+export const dynamicParams = true;
+export default function FilesLayout({ children }: { children: React.ReactNode }) {
+  return children;
+}
